@@ -7,12 +7,17 @@ Every figure is sourced from the project's own publications (1000 Genomes Projec
 
 ## Features
 
-- **Animated 3D double helix** rendered on `<canvas>` — sugar-phosphate backbones, base-pair rungs, depth shading, endless rotation/streaming.
-- **Artistic / Scientific toggle** (icon toolbar) with a smooth geometry **morph** between a textured ribbon and a clean smooth model.
-  - *Artistic* — strand 1 `#ee6c43`, strand 2 light grey; rungs `#f0f1f5`.
-  - *Scientific* — ribbons and rungs colour-coded by variant **rarity** (rare / low-freq / common); rungs split 50-50 by their two base colours.
-- **Base-pair counter** in Montserrat, conveying genome scale (~3.2 billion bp).
-- **Color legend** (A/T/C/G + rarity) at bottom-left.
+A single editorial page (`index.html`, no build step) in five numbered chapters, each ending in a plain-language **takeaway**:
+
+- **Hero helix**: the animated canvas double helix (Artistic / Scientific morph). Hover to slow it and read any base pair and its rarity tier; a live counter steps through the 2,504 genomes.
+- **01 Scale**: a 3,200-book "library" (one book = 1M letters). Pick a layer, from 4–5M variant sites down to the ~27 rare-disease variants, to see how many books it touches.
+- **02 Rarity**: a 100-square waffle that flips between *the catalogue* (76% rare) and *one person* (1–4% rare).
+- **03 People**: all 2,504 genomes as dots by population, plus the regions that were never sampled, and variant sites per genome by ancestry.
+- **04 Depth**: a read-pileup simulator. Drag coverage from 1× to 40× (presets 7.4× and 30×) and watch a heterozygous call go from missed to confident.
+- **05 Gene lab**: eight famous variants (LCT, HERC2, SLC24A5, EDAR, ALDH2, ABCC11, APOE, HBB) with chromosome map and per-ancestry frequency grids. Choose a lens, style, name and note, then:
+  - **Save specimen**: stored in `localStorage` and shown on the "My specimens" shelf,
+  - **PNG**: downloads a 1080×1350 specimen card,
+  - **Link**: copies a URL (`#g=LCT&l=EUR&s=sci&n=…`) that reopens the exact settings.
 
 ## Fonts
 
